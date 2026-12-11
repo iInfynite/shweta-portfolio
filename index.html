@@ -18,12 +18,15 @@
     <link rel="stylesheet" href="css/default.css">
 
     <!-- Style -->
+    <link rel="stylesheet" href="css/portfolioPage.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/glass.css">
 
     
 </head>
 
-<body>
+<body class="scroll-page">
+    <div class="scroll-progress" id="scrollProgress"></div>
 
     <div id="main-wrapper">
         <header>
@@ -35,7 +38,7 @@
                          <div class="logo-btn">
                             <!-- Logo Start -->
                             <div class="logo">
-                                <a href="index.html"><img src="img/logo/logo2.png" alt="Logo"></a>
+                                <a href="#home" class="brand-mark" aria-label="Shweta Jadhav"><span>Shweta</span><svg viewBox="0 0 148 16" aria-hidden="true"><path d="M2 10C24 3 46 15 72 8s48-6 74 2" fill="none" stroke="#9e0042" stroke-width="2.2" stroke-linecap="round"/><circle cx="143" cy="10" r="2.5" fill="#1c1416"/></svg></a>
                             </div>
                             <!-- Logo End -->
                             <!-- Manu Btn Start -->
@@ -52,29 +55,29 @@
                         <div class="overlay"></div>
                         <ul>
                             <li>
-                                <a href="index.html" class="active"><i class="fas fa-home"></i>
+                                <a href="#home" class="active"><i class="fas fa-home"></i>
                                     <span>Home</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="portfolio.html"><i class="fas fa-briefcase"></i>
-                                    <span>Portfolio</span>
+                                <a href="#about"><i class="fas fa-file-invoice"></i>
+                                    <span>About</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="about.html"><i class="fas fa-file-invoice"></i>
-                                    <span>About</span>
+                                <a href="#work"><i class="fas fa-briefcase"></i>
+                                    <span>Portfolio</span>
                                 </a>
                             </li>
                         
                             <li>
-                                <a href="services.html"><i class="fas fa-th"></i>
+                                <a href="#services"><i class="fas fa-th"></i>
                                     <span>Services</span>
                                 </a>
                             </li>
                         
                             <li>
-                                <a href="contact.html"><i class="fas fa-phone-alt"></i>
+                                <a href="#contact"><i class="fas fa-phone-alt"></i>
                                     <span>Contact</span>
                                 </a>
                             </li>
@@ -98,19 +101,19 @@
         </header>
         <main>
             <!-- Banner Start -->
-            <section class="banner">
+            <section class="banner" id="home">
                 <div class="container">
                     <div class="row">
                         <div class="col-lg-7 order-last order-lg-first">
                             <div class="banner-text">
-                               <h6>
-                                <span id="dateTime" style="border-bottom: 2px solid #9e0042; padding-bottom: 4px; display: inline-block;"></span>
-                               </h6>
-                                <h6 class="space-caps">Welcome to My Portfolio, My Name is Shweta Jadhav</h6>
-                                <h2>Design makes anything When you call myself</h2>
-                                <p class="des-text">I'm a professional <b>Graphic designer</b> since 2021. I love design, development very much.
-                                </p>
-                                <a href="about.html" class="btn-anime">About me</a>
+                                <h6 class="space-caps">Graphic designer in Pune</h6>
+                                <h2>Shweta<br>Jadhav</h2>
+                                <p class="des-text">Logos, print, and identity systems since 2021. Clear shapes, careful type, and work that holds up on paper.</p>
+                                <div class="hero-actions">
+                                    <a href="#featured" class="btn-anime">View work</a>
+                                    <a href="#about" class="btn-ghost">About</a>
+                                </div>
+                                <a href="#featured" class="scroll-hint" aria-label="Scroll down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v12M7 12l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                             </div>
                         </div>
                         <div class="col-lg-4 order-first order-lg-last offset-lg-1">
@@ -122,40 +125,650 @@
                 </div>
             </section>
             <!-- Banner End -->
+
+            <div class="marquee" aria-hidden="true">
+                <div class="marquee-track">
+                    <span>Logo design</span>
+                    <span>Print</span>
+                    <span>Packaging</span>
+                    <span>Brand identity</span>
+                    <span>Expo invites</span>
+                    <span>Standees</span>
+                    <span>Banners</span>
+                    <span>Logo design</span>
+                    <span>Print</span>
+                    <span>Packaging</span>
+                    <span>Brand identity</span>
+                    <span>Expo invites</span>
+                    <span>Standees</span>
+                    <span>Banners</span>
+                </div>
+            </div>
+
+            <section class="featured" id="featured">
+                <div class="container">
+                    <div class="studio">
+                        <div class="studio-copy">
+                            <p class="studio-kicker">Selected work</p>
+                            <h2>Print, identity, and the pieces people keep.</h2>
+                            <p>Logos, invites, and standees, made to look finished in the hand.</p>
+                            <a href="#work" class="btn-cta">View designs</a>
+                        </div>
+                        <div class="studio-frame">
+                            <img src="img/portfolio/expo-invite/expo1.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+<section class="about" id="about">
+                <div class="container">
+                    <div class="title">
+                        <h2>About</h2>
+                    </div>
+                    <div class="row align-items-center">
+                        <div class="col-lg-5">
+                            <!-- About Profile Start -->
+                            <div class="about-profile">
+                                <img src="img/home/shweta-about-image.png" alt="about-profile">
+                            </div>
+                            <!-- About Profile End -->
+                        </div>
+                        <div class="col-lg-7">
+                            <!-- About Text Start -->
+                            <div class="about-text">
+                                <h6 class="space-caps"><b>I’m Shweta Jadhav</b></h6>
+                                <h6><strong>Graphic designer for more than 3 years..</strong></h6>
+                                <p class="des-text">I'm a graphic designer who specializes in progressive brand
+                                    development that helps companies and entrepreneurs achieve their business goals.
+                                    I've been professionally designing logos, print materials, packaging, and branding
+                                    projects for around seven years now.</p>
+                                <!-- About Info Start -->
+                                <div class="about-info">
+                                    <ul>
+                                        <li>
+                                            <i class="fas fa-user"></i>
+                                            <p>Name: Shweta Jadhav</p>
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-map-marker-alt"></i>
+                                            <p>Location: Pune, Maharashtra</p>
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-envelope-open-text"></i>
+                                            <p>Mail: Shwetanjadhav2018@gmail.com</p>
+                                        </li>
+                                    </ul>
+                                    <ul>
+                                        <li>
+                                            <i class="far fa-calendar-alt"></i>
+                                            <p>Date of Birth: 2000 & 25 Years</p>
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-user-graduate"></i>
+                                            <p>Degree: BA</p>
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-phone-alt"></i>
+                                            <p>Phone: 9307081860</p>
+                                        </li>
+                                    </ul>
+                                    
+                                </div>
+                                <!-- About Info End -->
+                                <!-- About Social Start -->
+                                <div class="about-social">
+                                    <ul>
+                                        <li><a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="https://www.pinterest.com" target="_blank"><i class="fab fa-pinterest-p"></i></a></li>
+                                        <li><a href="https://www.behance.net/shwetajadhav11" target="_blank"><i class="fab fa-behance"></i></a></li>
+                                        <li><a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                                    </ul>
+                                </div>
+                                <!-- About Social End -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+<section class="portfolio" id="work">
+                <div class="container">
+                    <div class="title">
+                        <h2>Portfolio</h2>
+                    </div>
+                    <!-- Portfolio Demo Btn Start -->
+                   <!-- <div class="portfolio-demo-btn">
+                        <button data-filter=".logo-designs" class="active">Logo Designs</button>
+                        <button data-filter=".expo-invite">Flat Designs</button>
+                        <button data-filter=".standee-designs">Card Designs</button>
+                        <button data-filter=".banner-designs">Flyers Designs</button>
+                   -->
+                    <!-- Portfolio Demo Btn End -->
+                    <!-- Portfolio Demo Start -->
+
+
+                    <div class="container">
+                        <div class="filter-area ">
+                    
+                          <div id="myBtnContainer">
+                                <button class="btn-filter active" onclick="filterSelection('logo-designs')">Logo Design</button>
+                                <button class="btn-filter" onclick="filterSelection('expo-invite')">Expo Invite</button>
+                                <button class="btn-filter" onclick="filterSelection('standee-designs')">Standee</button>
+                                <button class="btn-filter" onclick="filterSelection('banner-designs')">Banners</button>
+                                <button class="btn-filter" onclick="filterSelection('news-paper')">Newspaper</button>
+                            </div>
+                    
+                        </div>
+                    
+                    </div>
+
+
+
+
+                    <div class="row portfolio-demo">
+                        <!-- Portfolio Logo Design Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv logo-designs">
+                            <a class="venobox" data-gall="gallery01" href="img/portfolio/Logos/L1.jpg">
+                                <img src="img/portfolio/Logos/L1.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv logo-designs">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/Logos/L2.jpg">
+                                <img src="img/portfolio/Logos/L2.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv logo-designs">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/Logos/L3.jpg">
+                                <img src="img/portfolio/Logos/L3.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item mobile-app filterDiv logo-designs">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/Logos/L4.jpg">
+                                <img src="img/portfolio/Logos/L4.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv logo-designs">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/Logos/L5.jpg">
+                                <img src="img/portfolio/Logos/L5.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv logo-designs">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/Logos/L6.jpg">
+                                <img src="img/portfolio/Logos/L6.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+
+                        <!-- Portfolio expo invite Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv expo-invite">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/expo-invite/expo1.jpg">
+                                <img src="img/portfolio/expo-invite/expo1.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv expo-invite">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/expo-invite/expo2.jpg">
+                                <img src="img/portfolio/expo-invite/expo2.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv expo-invite">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/expo-invite/expo3.jpg">
+                                <img src="img/portfolio/expo-invite/expo3.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv expo-invite">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/expo-invite/expo4.jpg">
+                                <img src="img/portfolio/expo-invite/expo4.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv expo-invite">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/expo-invite/expo5.jpg">
+                                <img src="img/portfolio/expo-invite/expo5.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv expo-invite">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/expo-invite/expo6.jpg">
+                                <img src="img/portfolio/expo-invite/expo6.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                        <!-- Portfolio Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee1.jpg">
+                                <img src="img/portfolio/standee-designs/standee1.jpg" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee2.jpg">
+                                    <img src="img/portfolio/standee-designs/standee2.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee3.jpg">
+                                    <img src="img/portfolio/standee-designs/standee3.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee4.jpg">
+                                    <img src="img/portfolio/standee-designs/standee4.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee5.jpg">
+                                    <img src="img/portfolio/standee-designs/standee5.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee6.jpg">
+                                    <img src="img/portfolio/standee-designs/standee6.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee7.jpg">
+                                    <img src="img/portfolio/standee-designs/standee7.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee8.jpg">
+                                    <img src="img/portfolio/standee-designs/standee8.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+
+                            <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv standee-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/standee-designs/standee9.jpg">
+                                    <img src="img/portfolio/standee-designs/standee9.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+
+                            
+                            
+                                <!-- Portfolio Banner Design Item Start -->
+                                <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                                    <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B2.jpg">
+                                        <img src="img/portfolio/banners/B2.jpg" alt="portfolio-img">
+                                    </a>
+                                </div>
+                                <!-- Portfolio Item End -->
+                                    <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B5.jpg">
+                                    <img src="img/portfolio/banners/B5.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+                                <!-- Portfolio Item Start -->
+                                <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                                    <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B6.jpg">
+                                        <img src="img/portfolio/banners/B6.jpg" alt="portfolio-img">
+                                    </a>
+                                </div>
+                                <!-- Portfolio Item End -->
+                                    <!-- Portfolio Item Start -->
+                            <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                                <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B7.jpg">
+                                    <img src="img/portfolio/banners/B7.jpg" alt="portfolio-img">
+                                </a>
+                            </div>
+                            <!-- Portfolio Item End -->
+                                <!-- Portfolio Item Start -->
+                                <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                                    <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B8.jpg">
+                                        <img src="img/portfolio/banners/B8.jpg" alt="portfolio-img">
+                                    </a>
+                                </div>
+                                <!-- Portfolio Item End -->
+                       <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B22.jpg">
+                            <img src="img/portfolio/banners/B22.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B9.jpg">
+                            <img src="img/portfolio/banners/B9.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B10.jpg">
+                            <img src="img/portfolio/banners/B10.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B11.jpg">
+                            <img src="img/portfolio/banners/B11.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B11.jpg">
+                            <img src="img/portfolio/banners/B11.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B12.jpg">
+                            <img src="img/portfolio/banners/B12.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B17.jpg">
+                            <img src="img/portfolio/banners/B17.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B13.jpg">
+                            <img src="img/portfolio/banners/B13.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B14.jpg">
+                            <img src="img/portfolio/banners/B14.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B15.jpg">
+                            <img src="img/portfolio/banners/B15.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B16.jpg">
+                            <img src="img/portfolio/banners/B16.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B18.jpg">
+                            <img src="img/portfolio/banners/B18.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B19.jpg">
+                            <img src="img/portfolio/banners/B19.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B20.jpg">
+                            <img src="img/portfolio/banners/B20.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B21.jpg">
+                            <img src="img/portfolio/banners/B21.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    <!-- Portfolio Item End -->
+
+                    <!-- Portfolio Item Start -->
+                       <div class="col-sm-6 col-lg-4 portfolio-item filterDiv banner-designs">
+                        <a class="venobox " data-gall="gallery01" href="img/portfolio/banners/B4.jpg">
+                            <img src="img/portfolio/banners/B4.jpg" alt="portfolio-img">
+                        </a>
+                    </div>
+                    
+
+                    <!-- Portfolio news-paper Item Start -->
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv news-paper">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/news-paper/N1.png">
+                                <img src="img/portfolio/news-paper/N1.png" alt="portfolio-img">
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv news-paper">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/news-paper/N2.png">
+                                <img src="img/portfolio/news-paper/N2.png" alt="portfolio-img">
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv news-paper">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/news-paper/N3.png">
+                                <img src="img/portfolio/news-paper/N3.png" alt="portfolio-img">
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv news-paper">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/news-paper/N4.png">
+                                <img src="img/portfolio/news-paper/N4.png" alt="portfolio-img">
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv news-paper">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/news-paper/N5.png">
+                                <img src="img/portfolio/news-paper/N5.png" alt="portfolio-img">
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4 portfolio-item filterDiv news-paper">
+                            <a class="venobox " data-gall="gallery01" href="img/portfolio/news-paper/N6.png">
+                                <img src="img/portfolio/news-paper/N6.png" alt="portfolio-img">
+                            </a>
+                        </div>
+                        <!-- Portfolio Item End -->
+
+                                                
+                        
+
+
+
+
+
+
+                    </div>
+                    <!-- Portfolio Demo End -->
+
+
+                </div>
+            </section>
+
+<section class="services" id="services">
+                <div class="container">
+                    <div class="title">
+                        <h2>Services</h2>
+                        <p class="des-text">Visual work for brands that want their identity, print, and campaigns to feel finished.</p>
+                    </div>
+                    <div class="service-list">
+                        <article>
+                            <span>01</span>
+                            <div>
+                                <h3>Logo design</h3>
+                                <p>Marks and wordmarks with a clear shape people remember.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <span>02</span>
+                            <div>
+                                <h3>Flat design</h3>
+                                <p>Clean layouts that stay sharp in print and on screen.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <span>03</span>
+                            <div>
+                                <h3>Graphic design</h3>
+                                <p>Posters, flyers, and campaigns with one strong visual point.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <span>04</span>
+                            <div>
+                                <h3>Photography</h3>
+                                <p>Portraits and product frames that sit naturally with the brand.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <span>05</span>
+                            <div>
+                                <h3>Branding</h3>
+                                <p>Color, type, and identity that stay consistent across every piece.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <span>06</span>
+                            <div>
+                                <h3>Online support</h3>
+                                <p>A direct line when a file, size, or revision needs a quick fix.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+<section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-header">
+        <h2>Let's Connect</h2>
+        <p>Feel free to reach out through phone, email, or visit me directly.</p>
+      </div>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <i class="fas fa-phone-alt"></i>
+          <h4>Call Me</h4>
+          <p>+91 9307081860</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <h4>Email Me</h4>
+          <p>shwetajadhav@gmail.com</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h4>Visit Me</h4>
+          <p>Pune, Maharashtra</p>
+        </div>
+      </div>
+      <div class="cta-box">
+        <a href="mailto:shwetajadhav@gmail.com" class="btn-cta">Send an Email</a>
+      </div>
+    </div>
+  </section>
+            <footer class="site-footer">
+                <div class="container">
+                    <div>
+                        <strong>Shweta Jadhav</strong>
+                        <p>Graphic designer · Pune</p>
+                    </div>
+                    <a href="https://www.behance.net/shwetajadhav11" target="_blank">Behance</a>
+                    <a href="#home" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V7M7 12l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+            </footer>
         </main>
+        <a href="#home" class="to-top-float" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V7M7 12l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
 
 
 
 
-    <!-- jQuery   -->
-    <script src="js/vendor/jquery-3.5.1.min.js"></script>   -->
-
-    <!-- Bootstrap -->
-    <script src="js/vendor/bootstrap.min.js"></script>    -->
-
-    <!-- Popper -->
+    <script src="js/vendor/jquery-3.5.1.min.js"></script>
+    <script src="js/vendor/bootstrap.min.js"></script>
     <script src="js/vendor/popper.min.js"></script>
-
+    <script src="js/portfolioPage.js"></script>
+    <script>
+      (function () {
+        var links = Array.prototype.slice.call(document.querySelectorAll("header .main-manu a"));
+        function spy() {
+          var mark = window.scrollY + 120;
+          var current = links[0];
+          links.forEach(function (link) {
+            var id = link.getAttribute("href");
+            if (!id || id.charAt(0) !== "#") return;
+            var section = document.querySelector(id);
+            if (!section) return;
+            var top = section.getBoundingClientRect().top + window.scrollY;
+            if (top <= mark) current = link;
+          });
+          links.forEach(function (link) {
+            link.classList.toggle("active", link === current);
+          });
+          var bar = document.getElementById("scrollProgress");
+          var topBtn = document.getElementById("toTop");
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          if (bar) bar.style.transform = "scaleX(" + (max > 0 ? window.scrollY / max : 0) + ")";
+          if (topBtn) topBtn.classList.toggle("show", window.scrollY > 700);
+        }
+        window.addEventListener("scroll", spy, { passive: true });
+        spy();
+      })();
+    </script>
 </body>
-<script>
-  function updateDateTime() {
-    const now = new Date();
-
-    // Date format: 15 April, 2025
-    const options = { day: 'numeric', month: 'long', year: 'numeric' };
-    const date = now.toLocaleDateString('en-US', options);
-
-    // Time format: 10:30:45 AM (12-hour format)
-    const time = now.toLocaleTimeString('en-US');
-
-    document.getElementById('dateTime').textContent = date + ' ' + time;
-  }
-
-  // Update immediately and then every second
-  updateDateTime();
-  setInterval(updateDateTime, 1000);
-</script>
 
 
 

@@ -19,6 +19,7 @@
 
     <!-- Style -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/glass.css">
 
 </head>
 
@@ -33,7 +34,7 @@
                     <div class="logo-btn">
                         <!-- Logo Start -->
                         <div class="logo">
-                            <a href="index.html"><img src="img/logo/logo2.png" alt="Logo"></a>
+                            <a href="index.html#home" class="brand-mark" aria-label="Shweta Jadhav"><span>Shweta</span><svg viewBox="0 0 148 16" aria-hidden="true"><path d="M2 10C24 3 46 15 72 8s48-6 74 2" fill="none" stroke="#9e0042" stroke-width="2.2" stroke-linecap="round"/><circle cx="143" cy="10" r="2.5" fill="#1c1416"/></svg></a>
                         </div>
                         <!-- Logo End -->
                         <!-- Manu Btn Start -->
@@ -50,28 +51,28 @@
                         <div class="overlay"></div>
                         <ul>
                             <li>
-                                <a href="index.html"><i class="fas fa-home"></i>
+                                <a href="index.html#home"><i class="fas fa-home"></i>
                                     <span>Home</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="portfolio.html" class="active"><i class="fas fa-briefcase"></i>
+                                <a href="index.html#work" class="active"><i class="fas fa-briefcase"></i>
                                     <span>Portfolio</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="about.html"><i class="fas fa-file-invoice"></i>
+                                <a href="index.html#about"><i class="fas fa-file-invoice"></i>
                                     <span>About</span>
                                 </a>
                             </li>
                             
                             <li>
-                                <a href="services.html"><i class="fas fa-th"></i>
+                                <a href="index.html#services"><i class="fas fa-th"></i>
                                     <span>Services</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="contact.html"><i class="fas fa-phone-alt"></i>
+                                <a href="index.html#contact"><i class="fas fa-phone-alt"></i>
                                     <span>Contact</span>
                                 </a>
                             </li>
@@ -98,7 +99,7 @@
             <section class="portfolio">
                 <div class="container">
                     <div class="title">
-                        <h2>My Portfolios</h2>
+                        <h2>Portfolio</h2>
                     </div>
                     <!-- Portfolio Demo Btn Start -->
                    <!-- <div class="portfolio-demo-btn">
@@ -107,8 +108,6 @@
                         <button data-filter=".standee-designs">Card Designs</button>
                         <button data-filter=".banner-designs">Flyers Designs</button>
                    -->
-
-                    </div>
                     <!-- Portfolio Demo Btn End -->
                     <!-- Portfolio Demo Start -->
 
@@ -119,9 +118,9 @@
                           <div id="myBtnContainer">
                                 <button class="btn-filter active" onclick="filterSelection('logo-designs')">Logo Design</button>
                                 <button class="btn-filter" onclick="filterSelection('expo-invite')">Expo Invite</button>
-                                <button class="btn-filter" onclick="filterSelection('standee-designs')">Stande Design</button>
+                                <button class="btn-filter" onclick="filterSelection('standee-designs')">Standee</button>
                                 <button class="btn-filter" onclick="filterSelection('banner-designs')">Banners</button>
-                                <button class="btn-filter" onclick="filterSelection('news-paper')">News Paper</button>
+                                <button class="btn-filter" onclick="filterSelection('news-paper')">Newspaper</button>
                             </div>
                     
                         </div>
@@ -134,7 +133,7 @@
                     <div class="row portfolio-demo">
                         <!-- Portfolio Logo Design Item Start -->
                         <div class="col-sm-6 col-lg-4 portfolio-item filterDiv logo-designs">
-                            <a class="venobox" data-gall="gallery01" href="img/portfolio/Logos/L1.JPG">
+                            <a class="venobox" data-gall="gallery01" href="img/portfolio/Logos/L1.jpg">
                                 <img src="img/portfolio/Logos/L1.jpg" alt="portfolio-img">
                             </a>
                         </div>
