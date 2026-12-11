@@ -176,43 +176,24 @@ body.is-loading {
 }
 
 .site-loader-mark {
-    width: min(240px, 62vw);
+    width: min(440px, 86vw);
 }
 
-.site-loader-mark span {
-    display: block;
-    font-family: "Syne", sans-serif;
-    font-weight: 800;
-    font-size: clamp(52px, 12vw, 72px);
-    line-height: 0.9;
-    letter-spacing: -0.045em;
-    color: var(--ink);
-    animation: loader-in 0.35s ease both;
-}
-
-.site-loader-mark svg {
+.loader-mark {
     display: block;
     width: 100%;
-    height: 18px;
-    margin-top: 6px;
-    overflow: visible;
+    height: auto;
 }
 
-.site-loader-mark .loader-stroke {
-    stroke-width: 2.6;
-    stroke-dasharray: 190;
-    stroke-dashoffset: 190;
-    animation: loader-draw 0.9s cubic-bezier(0.4, 0, 0.2, 1) 0.15s forwards;
+.loader-mark .loader-stroke {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: loader-draw 0.95s cubic-bezier(0.4, 0, 0.2, 1) 0.15s forwards;
 }
 
-.site-loader-mark circle {
+.loader-mark .loader-dot {
     opacity: 0;
-    animation: loader-dot 0.28s ease 1.2s forwards;
-}
-
-@keyframes loader-in {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: none; }
+    animation: loader-dot 0.28s ease 1s forwards;
 }
 
 @keyframes loader-draw {
@@ -224,15 +205,14 @@ body.is-loading {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .site-loader-mark span,
-    .site-loader-mark .loader-stroke,
-    .site-loader-mark circle {
+    .loader-mark .loader-stroke,
+    .loader-mark .loader-dot {
         animation: none;
     }
-    .site-loader-mark .loader-stroke {
+    .loader-mark .loader-stroke {
         stroke-dashoffset: 0;
     }
-    .site-loader-mark circle {
+    .loader-mark .loader-dot {
         opacity: 1;
     }
 }
@@ -436,9 +416,10 @@ h6.space-caps {
 
 .banner .banner-text h2 {
     margin: 0 0 22px;
-    font-size: clamp(64px, 7vw, 104px);
-    line-height: 0.86;
+    font-size: clamp(48px, 4.2vw, 80px);
+    line-height: 1;
     letter-spacing: -0.055em;
+    white-space: nowrap;
     text-transform: none;
     color: var(--ink);
 }
@@ -1057,7 +1038,8 @@ p.des-text,
     }
 
     .banner .banner-text h2 {
-        font-size: clamp(56px, 16vw, 76px);
+        font-size: clamp(22px, 6.6vw, 40px);
+        white-space: nowrap;
     }
 
     .about,
@@ -1673,7 +1655,8 @@ body.scroll-page .contact-section {
     }
 
     .banner .banner-text h2 {
-        font-size: 52px;
+        font-size: clamp(30px, 9.2vw, 42px);
+        white-space: nowrap;
     }
 
     .hero-actions {
