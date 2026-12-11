@@ -25,7 +25,16 @@
     
 </head>
 
-<body class="scroll-page">
+<body class="scroll-page is-loading">
+    <div class="site-loader" id="siteLoader" role="status" aria-live="polite" aria-label="Loading">
+        <div class="site-loader-mark">
+            <span>Shweta</span>
+            <svg viewBox="0 0 148 16" aria-hidden="true">
+                <path class="loader-stroke" d="M2 10C24 3 46 15 72 8s48-6 74 2" fill="none" stroke="#9e0042" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="143" cy="10" r="2.5" fill="#1c1416"/>
+            </svg>
+        </div>
+    </div>
     <div class="scroll-progress" id="scrollProgress"></div>
 
     <div id="main-wrapper">
@@ -766,6 +775,27 @@
         }
         window.addEventListener("scroll", spy, { passive: true });
         spy();
+      })();
+      (function () {
+        var loader = document.getElementById("siteLoader");
+        if (!loader) return;
+        var started = Date.now();
+        var hidden = false;
+        function hide() {
+          if (hidden) return;
+          hidden = true;
+          var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          var wait = reduce ? 0 : Math.max(0, 1500 - (Date.now() - started));
+          setTimeout(function () {
+            loader.classList.add("is-done");
+            document.body.classList.remove("is-loading");
+            setTimeout(function () { loader.remove(); }, 650);
+          }, wait);
+        }
+        var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+        if (document.readyState === "complete") fontsReady.then(hide);
+        else window.addEventListener("load", function () { fontsReady.then(hide); });
+        setTimeout(hide, 4500);
       })();
     </script>
 </body>
